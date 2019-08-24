@@ -1,0 +1,1 @@
+Projeto de calculo numérico realizando a interface está sendo feita na interface de Delphi 7
